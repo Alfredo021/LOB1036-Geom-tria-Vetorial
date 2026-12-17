@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LOB1036 — Geometria Vetorial | EEL-USP</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <p class="sigla">EEL-USP • 1º Ano de Engenharia</p>
+      <h1>LOB1036 — Geometria Vetorial</h1>
+      <p>Disciplina online de apoio às atividades de graduação do primeiro ano dos cursos de Engenharia da EEL.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <h2>Sobre a Disciplina</h2>
+      <p>
+        Este repositório reúne o programa completo de tópicos de <strong>LOB1036 - Geometria Vetorial</strong>,
+        estruturado para apoiar os estudantes da Escola de Engenharia de Lorena (EEL-USP).
+        Clique em qualquer aula abaixo para abrir o resumo teórico, fórmulas principais e um exemplo prático.
+      </p>
+    </section>
+
+    <section class="programa">
+      <div class="programa-header">
+        <h2>Programa (22 Aulas)</h2>
+        <input type="text" id="busca-aula" placeholder="Buscar tópico ou número da aula..." aria-label="Buscar aula">
+      </div>
+      <div class="aulas-grid" id="lista-aulas">
+        <article class="aula-card" data-aula="1" tabindex="0" role="button" aria-label="Abrir conteúdo da Aula 1">
+          <div class="card-top">
+            <span class="aula-badge">Aula 1</span>
+            <span class="abrir-hint">Ver aula →</span>
+          </div>
+          <p>Definição de vetor como uma classe de equivalência de segmentos orientados.</p>
+        </article>
+        <article class="aula-card" data-aula="2" tabindex="0" role="button" aria-label="Abrir conteúdo da Aula 2">
+          <div class="card-top">
+            <span class="aula-badge">Aula 2</span>
+            <span class="abrir-hint">Ver aula →</span>
+          </div>
+          <p>Operações com vetores: soma, produto por escalar e combinação linear.</p>
+        </article>
+        <article class="aula-card" data-aula="3" tabindex="0" role="button" aria-label="Abrir conteúdo da Aula 3">
+          <div class="card-top">
+            <span class="aula-badge">Aula 3</span>
+            <span class="abrir-hint">Ver aula →</span>
+          </div>
+          <p>Vetores na geometria e na física: análise de forças e decomposição de vetores.</p>
+        </article>
+        <article class="aula-card" data-aula="4" tabindex="0" role="button" aria-label="Abrir conteúdo da Aula 4">
+          <div class="card-top">
+            <span class="aula-badge">Aula 4</span>
+            <span class="abrir-hint">Ver aula →</span>
+          </div>
+          <p>Dependência e independência linear de vetores.</p>
+        </article>
+        <article class="aula-card" data-aula="5" tabindex="0" role="button" aria-label="Abrir conteúdo da Aula 5">
+          <div class="card-top">
+            <span class="aula-badge">Aula 5</span>
+            <span class="abrir-hint">Ver aula →</span>
+          </div>
+          <p>Definição do conceito de base (canônicas e não canônicas), aplicações a R² e R³.</p>
+        </article>
+        <article class="aula-card" data-aula="6" tabindex="0" role="button" aria-label="Abrir conteúdo da Aula 6">
+          <div class="card-top">
+            <span class="aula-badge">Aula 6</span>
+            <span class="abrir-hint">Ver aula →</span>
+          </div>
+          <p>Produto escalar: definição, propriedades, norma de vetores, distância, desigualdades de Cauchy-Schwarz e triangular.</p>
+        </article>
+        <article class="aula-card" data-aula="7" tabindex="0" role="button" aria-label="Abrir conteúdo da Aula 7">
+          <div class="card-top">
+            <span class="aula-badge">Aula 7</span>
+            <span class="abrir-hint">Ver aula →</span>
+          </div>
+          <p>Projeção ortogonal de vetores. Bases ortonormais em R² e R³.</p>
+        </article>
+        <article class="aula-card" data-aula="8" tabindex="0" role="button" aria-label="Abrir conteúdo da Aula 8">
+          <div class="card-top">
+            <span class="aula-badge">Aula 8</span>
+            <span class="abrir-hint">Ver aula →</span>
+          </div>
+          <p>Equação da reta: vetorial, simétrica e paramétrica; retas paralelas, ortogonais e coincidentes. Aplicações a R² e R³.</p>
+        </article>
+        <article class="aula-card" data-aula="9" tabindex="0" role="button" aria-label="Abrir conteúdo da Aula 9">
+          <div class="card-top">
+            <span class="aula-badge">Aula 9</span>
+            <span class="abrir-hint">Ver aula →</span>
+          </div>
+          <p>Lugares geométricos e parábola: definição, equação em R² com centro na origem e elementos (foco, diretriz, vértice).</p>
+        </article>
+        <article class="aula-card" data-aula="10" tabindex="0" role="button" aria-label="Abrir conteúdo da Aula 10">
+          <div class="card-top">
+            <span class="aula-badge">Aula 10</span>
+            <span class="abrir-hint">Ver aula →</span>
+          </div>
+          <p>Elipse e hipérbole: equações gerais com centro na origem e elementos (focos, diretrizes, vértices, assíntotas).</p>
+        </article>
+        <article class="aula-card" data-aula="11" tabindex="0" role="button" aria-label="Abrir conteúdo da Aula 11">
+          <div class="card-top">
+            <span class="aula-badge">Aula 11</span>
+            <span class="abrir-hint">Ver aula →</span>
+          </div>
+          <p>Translações: aplicação ao estudo das equações da parábola, elipse e hipérbole com centro em ponto (h,k).</p>
+        </article>
+        <article class="aula-card" data-aula="12" tabindex="0" role="button" aria-label="Abrir conteúdo da Aula 12">
+          <div class="card-top">
+            <span class="aula-badge">Aula 12</span>
+            <span class="abrir-hint">Ver aula →</span>
+          </div>
+          <p>Rotações: aplicação ao estudo das equações com eixo principal não paralelo aos eixos coordenados; equação geral de segundo grau em duas variáveis.</p>
+        </article>
+        <article class="aula-card" data-aula="13" tabindex="0" role="button" aria-label="Abrir conteúdo da Aula 13">
+          <div class="card-top">
+            <span class="aula-badge">Aula 13</span>
+            <span class="abrir-hint">Ver aula →</span>
+          </div>
+          <p>Curvas paramétricas no plano: y = f(x), circunferência e velocidade de curvas paramétricas.</p>
+        </article>
+        <article class="aula-card" data-aula="14" tabindex="0" role="button" aria-label="Abrir conteúdo da Aula 14">
+          <div class="card-top">
+            <span class="aula-badge">Aula 14</span>
+            <span class="abrir-hint">Ver aula →</span>
+          </div>
+          <p>Coordenadas polares: descrição de curvas como cardioides e rosáceas.</p>
+        </article>
+        <article class="aula-card" data-aula="15" tabindex="0" role="button" aria-label="Abrir conteúdo da Aula 15">
+          <div class="card-top">
+            <span class="aula-badge">Aula 15</span>
+            <span class="abrir-hint">Ver aula →</span>
+          </div>
+          <p>Produto vetorial: definição, propriedades e produto misto.</p>
+        </article>
+        <article class="aula-card" data-aula="16" tabindex="0" role="button" aria-label="Abrir conteúdo da Aula 16">
+          <div class="card-top">
+            <span class="aula-badge">Aula 16</span>
+            <span class="abrir-hint">Ver aula →</span>
+          </div>
+          <p>Equação do plano: vetorial, paramétrica e cartesiana. Aplicações em R³.</p>
+        </article>
+        <article class="aula-card" data-aula="17" tabindex="0" role="button" aria-label="Abrir conteúdo da Aula 17">
+          <div class="card-top">
+            <span class="aula-badge">Aula 17</span>
+            <span class="abrir-hint">Ver aula →</span>
+          </div>
+          <p>Posições relativas entre retas, planos e retas com planos em R³.</p>
+        </article>
+        <article class="aula-card" data-aula="18" tabindex="0" role="button" aria-label="Abrir conteúdo da Aula 18">
+          <div class="card-top">
+            <span class="aula-badge">Aula 18</span>
+            <span class="abrir-hint">Ver aula →</span>
+          </div>
+          <p>Superfícies quádricas centrais: elipsoides, hiperboloides de uma e duas folhas.</p>
+        </article>
+        <article class="aula-card" data-aula="19" tabindex="0" role="button" aria-label="Abrir conteúdo da Aula 19">
+          <div class="card-top">
+            <span class="aula-badge">Aula 19</span>
+            <span class="abrir-hint">Ver aula →</span>
+          </div>
+          <p>Superfícies quádricas: cone, paraboloide elíptico e hiperbólico, e formas quádricas degeneradas.</p>
+        </article>
+        <article class="aula-card" data-aula="20" tabindex="0" role="button" aria-label="Abrir conteúdo da Aula 20">
+          <div class="card-top">
+            <span class="aula-badge">Aula 20</span>
+            <span class="abrir-hint">Ver aula →</span>
+          </div>
+          <p>Intersecção de superfícies no R³: quádricas com planos e quádricas com retas.</p>
+        </article>
+        <article class="aula-card" data-aula="21" tabindex="0" role="button" aria-label="Abrir conteúdo da Aula 21">
+          <div class="card-top">
+            <span class="aula-badge">Aula 21</span>
+            <span class="abrir-hint">Ver aula →</span>
+          </div>
+          <p>Coordenadas cilíndricas: descrição geral.</p>
+        </article>
+        <article class="aula-card" data-aula="22" tabindex="0" role="button" aria-label="Abrir conteúdo da Aula 22">
+          <div class="card-top">
+            <span class="aula-badge">Aula 22</span>
+            <span class="abrir-hint">Ver aula →</span>
+          </div>
+          <p>Coordenadas esféricas: descrição geral.</p>
+        </article>
+      </div>
+      <p id="sem-resultados" class="hidden">Nenhuma aula encontrada para o termo pesquisado.</p>
+    </section>
+  </main>
+
+  <!-- Modal de Conteúdo da Aula -->
+  <div id="modal-aula" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-titulo">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content">
+      <button id="modal-fechar" class="modal-close" aria-label="Fechar janela">&times;</button>
+      <span id="modal-badge" class="aula-badge"></span>
+      <h2 id="modal-titulo"></h2>
+      <div class="modal-section">
+        <h3>Resumo</h3>
+        <p id="modal-resumo"></p>
+      </div>
+      <div class="modal-section">
+        <h3>Fórmulas e Conceitos-Chave</h3>
+        <ul id="modal-formulas" class="formulas-list"></ul>
+      </div>
+      <div class="modal-section exemplo-box">
+        <h3>Exemplo</h3>
+        <p id="modal-exemplo"></p>
+      </div>
+      <div class="modal-nav">
+        <button id="btn-anterior" class="btn-nav">← Aula anterior</button>
+        <button id="btn-proxima" class="btn-nav">Próxima aula →</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; <span id="ano"></span> LOB1036 — Geometria Vetorial | EEL-USP</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
